@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Charm:wght@400;700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container" style="text-align: center;">
@@ -15,7 +15,7 @@
         <h4>By Timoti902</h4>
     </div>
     <div class="container">
-        <h2>Character based generator</h2>
+        <h2 style="text-align: center;">Character based generator</h2>
         <div class="container-generated">
             <input type="text" class="password-box" id="password-box" placeholder="The generated password will be here" readonly>
             <button id="copy-button">Copy</button>
@@ -53,10 +53,10 @@
         <button id="generate-password">Generate password</button>
     </div>
 
-    <div class="container">
-        <h2>Fantasy password generator</h2>
+    <div class="container-fantasy">
+        <h2 style="font-family: 'UnifrakturMaguntia'; text-align: center;">Fantasy password generator</h2>
         <div class="container-generated">
-            <input type="text" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
+            <input type="text" style="background-color: rgb(220, 255, 174);" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
             <button id="fantasy-copy-button">Copy</button>
         </div>
         <div>
@@ -65,25 +65,25 @@
         </div>
         <input type="range" id="fantasy-word-amount" class="length-selector" min="2" max="10" value="4">
 
-        <div class="option">
+        <div class="option-fantasy">
             <label>
                 <input type="checkbox" id="fantasy-include-symbol">
                 Add symbols between words
             </label>
         </div>
-        <div class="option">
+        <div class="option-fantasy">
             <label>
                 <input type="checkbox" id="fantasy-include-number" checked>
                 Add numbers between words
             </label>
         </div>
-        <div class="option">
+        <div class="option-fantasy">
             <label>
                 <input type="checkbox" id="fantasy-capitalisation" checked>
                 Capitalise first letters of words
             </label>
         </div>
-        <div class="option">
+        <div class="option-fantasy">
             <label for="fantasy_separator">Select separator style: </label>
             <select id="fantasy_separator">
                 <option value="dash">Dashes (-)</option>

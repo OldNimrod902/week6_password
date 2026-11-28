@@ -22,7 +22,7 @@ const fantasy_separator_selection = document.getElementById("fantasy_separator")
 
 const lowercase = "abcdefghijklmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-const symbols = "!@#$%^&*.,";
+const symbols = "!@#$%^&*.,[]{}()<>?";
 const numbers = "0123456789";
 const fantasy_wordlist = [
     "fantasy",
