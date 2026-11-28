@@ -22,6 +22,19 @@ body {
     margin: 30px auto;
 }
 
+.container-generated {
+    display: flex;
+    gap: 10px;
+    height: auto;
+    background-color: rgb(139, 171, 206);
+    border-radius: 20px;
+    padding: 10px;
+    width: 100%;
+    max-width: 750px;
+    box-sizing: border-box;
+    margin: 30px auto;
+}
+
 button {
     border: none;
     border-radius: 10px;
@@ -39,8 +52,8 @@ button:hover {
 }
 
 .password-box {
-    width: 400px;
-    max-width: 80%;
+    flex: 1;
+    min-width: none;
     padding: 12px;
     background-color: rgb(198, 244, 255);
     cursor: url("cursor_select.cur"), auto;
@@ -58,4 +71,8 @@ button:hover {
 #length-value {
     font-weight: bold;
     font-family: 'JetBrains Mono', Courier, monospace;
+}
+
+.option {
+    margin: 5px 5px;
 }

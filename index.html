@@ -10,38 +10,40 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div class="container" style="text-align: center;">
+        <h1 style="font-family: 'JetBrains Mono', Courier, monospace;">PASSWORD GENERATOR</h1>
+        <h4>By Timoti902</h4>
+    </div>
     <div class="container">
-        <h1>Password generator</h1>
-
-        <p>Now with <i style="font-family: 'Times New Roman', Times, serif;">fantasy</i> feature</p>
-
-        <input type="text" class="password-box" id="password-box" placeholder="The generated password will be here" readonly>
-        <button id="copy-button">Copy</button>
-
+        <h2>Character based generator</h2>
+        <div class="container-generated">
+            <input type="text" class="password-box" id="password-box" placeholder="The generated password will be here" readonly>
+            <button id="copy-button">Copy</button>
+        </div>
         <div>
             <label for="length">Password length: </label>
             <span id="length-value">16</span>
         </div>
         <input type="range" id="length" min="8" max="64" value="16">
-        <div>
+        <div class="option">
             <label>
                 <input type="checkbox" id="upper" checked>
                 Uppercase letters (ABC)
             </label>
         </div>
-        <div>
+        <div class="option">
             <label>
                 <input type="checkbox" id="lower" checked>
                 Lowercase letters (abc)
             </label>
         </div>
-        <div>
+        <div class="option">
             <label>
                 <input type="checkbox" id="number" checked>
                 Numbers (123)
             </label>
         </div>
-        <div>
+        <div class="option">
         <label>
             <input type="checkbox" id="special-char" checked>
             Special characters (!@#$%)
