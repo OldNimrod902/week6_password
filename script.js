@@ -9,6 +9,16 @@ const upper_checkbox = document.getElementById("upper");
 const number_checkbox = document.getElementById("number");
 const symbol_checkbox = document.getElementById("special-char");
 
+const fantasy_wordAmountSlider = document.getElementById("fantasy-word-amount");
+const fantasy_wordAmountValue = document.getElementById("fantasy-word-amount-value");
+const fantasy_generateButton = document.getElementById("generate-fantasy-password");
+const fantasy_passwordBox = document.getElementById("fantasy-password-box");
+const fantasy_copyButton = document.getElementById("fantasy-copy-button");
+
+const fantasy_checkbox_symbol = document.getElementById("fantasy-include-symbol");
+const fantasy_checkbox_number = document.getElementById("fantasy-include-number");
+const fantasy_checkbox_capitalisation = document.getElementById("fantasy-capitalisation");
+
 const lowercase = "abcdefghijklmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const symbols = "!@#$%^&*.,"

@@ -22,9 +22,9 @@
         </div>
         <div>
             <label for="length">Password length: </label>
-            <span id="length-value">16</span>
+            <span id="length-value" class="length-number">16</span>
         </div>
-        <input type="range" id="length" min="8" max="64" value="16">
+        <input type="range" id="length" class="length-selector" min="8" max="64" value="16">
         <div class="option">
             <label>
                 <input type="checkbox" id="upper" checked>
@@ -51,6 +51,39 @@
         </div>
 
         <button id="generate-password">Generate password</button>
+    </div>
+
+    <div class="container">
+        <h2>Fantasy word based generator</h2>
+        <div class="container-generated">
+            <input type="text" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
+            <button id="fantasy-copy-button">Copy</button>
+        </div>
+        <div>
+            <label for="fantasy-word-amount">Words generated: </label>
+            <span id="fantasy-word-amount-value" class="length-number">4</span>
+        </div>
+        <input type="range" id="fantasy-word-amount" class="length-selector" min="2" max="10" value="4">
+
+        <div class="option">
+            <label>
+                <input type="checkbox" id="fantasy-include-symbol" checked>
+                Add symbols between words
+            </label>
+        </div>
+        <div class="option">
+            <label>
+                <input type="checkbox" id="fantasy-include-number" checked>
+                Add numbers between words
+            </label>
+        </div>
+        <div class="option">
+            <label>
+                <input type="checkbox" id="fantasy-capitalisation" checked>
+                Capitalise first letters of words
+            </label>
+        </div>
+        <button id="generate-fantasy-password">Generate password</button>
     </div>
 
     <script src="script.js"></script>

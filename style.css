@@ -63,16 +63,22 @@ button:hover {
     border-radius: 10px;
 }
 
-#length {
+.length-selector {
     width: 100%;
     accent-color: rgb(5, 59, 139);
 }
 
-#length-value {
+.length-number {
     font-weight: bold;
     font-family: 'JetBrains Mono', Courier, monospace;
 }
 
 .option {
     margin: 5px 5px;
+}
+
+.option input[type="checkbox"] {
+    accent-color: rgb(5, 59, 139);
+    width: 16px;
+    height: 16px;
 }
