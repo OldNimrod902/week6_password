@@ -92,8 +92,25 @@ function createPassword() {
 }
 
 bulk_generateButton.addEventListener("click", function() {
+    bulk_results.innerHTML = "";
+    const amount = Number(bulk_amount.value);
+    for(let i=0; i<amount; i++) {
+        let password = createPassword();
 
+        const password_element = document.createElement("p");
+        password_element.textContent = password;
+        bulk_results.appendChild(password_element);
+    }
 });
+
+bulk_copy.addEventListener("click", function() {
+    navigator.clipboard.writeText(bulk_results.innerText);
+
+    bulk_copy.textContent = "Copied all to clipboard";
+    setTimeout(function() {
+        bulk_copy.textContent = "Copy all"
+    }, 1500)
+})
 
 lengthSlider.addEventListener("input", function() {
     lengthValue.textContent = lengthSlider.value;
