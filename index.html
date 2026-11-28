@@ -13,8 +13,14 @@
     <div class="container" style="text-align: center;">
         <h1 style="font-family: 'JetBrains Mono', Courier, monospace;">PASSWORD GENERATOR</h1>
         <h4>By Timoti902</h4>
+        <nav>
+            <a href="#classic-generator">Classic generator</a>
+            <a href="#bulk-generator">Bulk generator</a>
+            <a href="#fantasy-generator">Fantasy generator</a>
+            <a href="#important-info">Important information</a>
+        </nav>
     </div>
-    <div class="container">
+    <div class="container" id="classic-generator">
         <h2 style="text-align: center;">Character based generator</h2>
         <div class="container-generated">
             <input type="text" class="password-box" id="password-box" placeholder="The generated password will be here" readonly>
@@ -62,7 +68,7 @@
         <button id="generate-password">Generate password</button>
     </div>
 
-    <div class="container">
+    <div class="container" id="bulk-generator">
         <h2 style="text-align: center;">Bulk password generator</h2>
         <p>This uses the settings used in the main password generator.</p>
         <label for="bulk-amount">Enter the number of passwords you want to generate: </label>
@@ -73,7 +79,7 @@
         
     </div>
 
-    <div class="container-fantasy">
+    <div class="container-fantasy" id="fantasy-generator">
         <h2 style="font-family: 'UnifrakturMaguntia'; text-align: center;">Fantasy password generator</h2>
         <div class="container-generated">
             <input type="text" style="background-color: rgb(220, 255, 174);" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
@@ -114,7 +120,7 @@
         <button id="generate-fantasy-password">Generate password</button>
     </div>
 
-    <div class="container">
+    <div class="container" id="important-info">
         <h2 style="font-family: 'JetBrains Mono', Courier, monospace;">Important to know</h2>
         <h4>The longer the better</h4>
         <p>Your passwords should be at least <b>12 characters</b> long, but aim for 15 or more.</p>
