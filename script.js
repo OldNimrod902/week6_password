@@ -10,6 +10,7 @@ const lower_checkbox = document.getElementById("lower");
 const upper_checkbox = document.getElementById("upper");
 const number_checkbox = document.getElementById("number");
 const symbol_checkbox = document.getElementById("special-char");
+const similar_checkbox = document.getElementById("similar");
 
 const fantasy_wordAmountSlider = document.getElementById("fantasy-word-amount");
 const fantasy_wordAmountValue = document.getElementById("fantasy-word-amount-value");
@@ -22,10 +23,11 @@ const fantasy_checkbox_number = document.getElementById("fantasy-include-number"
 const fantasy_checkbox_capitalisation = document.getElementById("fantasy-capitalisation");
 const fantasy_separator_selection = document.getElementById("fantasy_separator");
 
-const lowercase = "abcdefghijklmnopqrstuvwxyz";
-const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const lowercase = "abcdefghijkmnopqrstuvwxyz";
+const uppercase = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 const symbols = "!@#$%^&*.,[]{}()<>?";
-const numbers = "0123456789";
+const numbers = "23456789";
+const similar = "0O1Il"
 const fantasy_wordlist = [
     "fantasy",
     "dragon",
@@ -97,7 +99,10 @@ generateButton.addEventListener("click", function() {
         usableChars += numbers;
     }
     if(symbol_checkbox.checked) {
-        usableChars += symbols
+        usableChars += symbols;
+    }
+    if(similar_checkbox.checked) {
+        usableChars += similar;
     }
     if(usableChars.length === 0) {
         passwordBox.value="Select at least a single option!";
