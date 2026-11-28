@@ -16,7 +16,41 @@
         <p>Now with <i style="font-family: 'Times New Roman', Times, serif;">fantasy</i> feature</p>
 
         <input type="text" class="password-box" placeholder="The generated password will be here" readonly>
-        <button>Copy</button>
+        <button id="copy-button">Copy</button>
+    </div>
+
+    <div class="container">
+        <div>
+            <label for="length">Password length: </label>
+            <span id="length-value">16</span>
+        </div>
+        <input type="range" id="length" min="8" max="64" value="16">
+        <div>
+            <label>
+                <input type="checkbox" id="upper" checked>
+                Uppercase letters (ABC)
+            </label>
+        </div>
+        <div>
+            <label>
+                <input type="checkbox" id="lower" checked>
+                Lowercase letters (abc)
+            </label>
+        </div>
+        <div>
+            <label>
+                <input type="checkbox" id="number" checked>
+                Numbers (123)
+            </label>
+        </div>
+        <div>
+        <label>
+            <input type="checkbox" id="special-char" checked>
+            Special characters (!@#$%)
+        </label>
+        </div>
+
+        <button id="generate=password">Generate password</button>
     </div>
 
     <script src="script.js"></script>

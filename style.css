@@ -1,6 +1,9 @@
 body {
-    font-family: 'Archivo', Tahoma, Geneva, Verdana, sans-serif;
-    background-image: linear-gradient(to right, rgb(176, 205, 221), rgb(200, 248, 238));
+    font-family: 'Archivo', Tahoma, Geneva, Verdana, sans-serif;   
+    background-image: linear-gradient(to bottom right, rgb(176, 205, 221), rgb(151, 196, 214));
+    min-height: 100vh;
+}
+* {
     cursor: url("cursor_simple.cur"), auto;
 }
 
@@ -44,4 +47,13 @@ button:hover {
     font-weight: bold;
     border: none;
     border-radius: 10px;
+}
+
+#length {
+    width: 100%;
+    accent-color: rgb(5, 59, 139);
+}
+
+#length-value {
+    font-weight: bold;
 }
