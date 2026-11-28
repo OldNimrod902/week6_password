@@ -21,15 +21,41 @@ const fantasy_checkbox_capitalisation = document.getElementById("fantasy-capital
 
 const lowercase = "abcdefghijklmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-const symbols = "!@#$%^&*.,"
-const numbers = "0123456789"
+const symbols = "!@#$%^&*.,";
+const numbers = "0123456789";
+const fantasy_wordlist = [
+    "fantasy",
+    "dragon",
+    "sword",
+    "poobert",
+    "magic",
+    "mythology",
+    "dream",
+    "fable",
+    "mystery",
+    "tale",
+    "castle",
+    "wizard",
+    "legend",
+    "lore",
+    "book",
+    "rolepay",
+    "strange",
+    "stories",
+    "hope",
+    "cosplay",
+    "villian"
+];
 
 let usableChars = "";
-
 let generatedPassword = ""
 
 lengthSlider.addEventListener("input", function() {
     lengthValue.textContent = lengthSlider.value;
+});
+
+fantasy_wordAmountSlider.addEventListener("input", function() {
+    fantasy_wordAmountValue.textContent = fantasy_wordAmountSlider.value;
 });
 
 generateButton.addEventListener("click", function() {
@@ -59,6 +85,41 @@ generateButton.addEventListener("click", function() {
     passwordBox.value=generatedPassword;
 });
 
+fantasy_generateButton.addEventListener("click", function() {
+    generatedPassword = "";
+    let word = "";
+    word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
+    if(fantasy_checkbox_capitalisation.checked) {
+        word = word.charAt(0).toUpperCase() + word.slice(1);
+    }
+    generatedPassword += word;
+    for(let i=0; i<fantasy_wordAmountSlider.value-1; i++) {
+        if(fantasy_checkbox_number.checked) {
+            generatedPassword += Math.floor(Math.random() * 10);
+        }
+        word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
+        
+        if(fantasy_checkbox_symbol.checked) {
+            generatedPassword += symbols[Math.floor(Math.random()* symbols.length)];
+        }
+
+        word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
+        if(fantasy_checkbox_capitalisation.checked) {
+            word = word.charAt(0).toUpperCase() + word.slice(1);
+        }
+        generatedPassword += word;
+    }
+    if(fantasy_checkbox_number.checked) {
+        generatedPassword += Math.floor(Math.random() * 10);
+    }
+    word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
+        
+    if(fantasy_checkbox_symbol.checked) {
+        generatedPassword += symbols[Math.floor(Math.random()* symbols.length)];
+    }
+    fantasy_passwordBox.value=generatedPassword;
+})
+
 copyButton.addEventListener("click", function() {
     passwordBox.select();
     navigator.clipboard.writeText(passwordBox.value);
@@ -66,5 +127,15 @@ copyButton.addEventListener("click", function() {
     copyButton.textContent = "Copied to clipboard";
     setTimeout(function() {
         copyButton.textContent = "Copy"
+    }, 1500)
+});
+
+fantasy_copyButton.addEventListener("click", function() {
+    fantasy_passwordBox.select();
+    navigator.clipboard.writeText(fantasy_passwordBox.value);
+
+    fantasy_copyButton.textContent = "Copied to clipboard";
+    setTimeout(function() {
+        fantasy_copyButton.textContent = "Copy"
     }, 1500)
 });
