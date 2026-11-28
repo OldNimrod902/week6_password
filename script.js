@@ -3,9 +3,17 @@ const lengthValue = document.getElementById("length-value");
 const generateButton = document.getElementById("generate-password");
 const passwordBox = document.getElementById("password-box");
 
+const lower_checkbox = document.getElementById("lower");
+const upper_checkbox = document.getElementById("upper");
+const number_checkbox = document.getElementById("number");
+const symbol_checkbox = document.getElementById("special-char");
+
 const lowercase = "abcdefghijklmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const symbols = "!@#$%^&*.,"
+const numbers = "0123456789"
+
+let usableChars = "";
 
 let generatedPassword = ""
 
@@ -15,9 +23,23 @@ lengthSlider.addEventListener("input", function() {
 
 generateButton.addEventListener("click", function() {
     generatedPassword = "";
-    for(let i=0; i<10; i++) {
-        const randomIndex = Math.floor(Math.random()* lowercase.length);
-        const randomChar = lowercase[randomIndex];
+    usableChars = "";
+    if(lower_checkbox.checked) {
+        usableChars += lowercase;
+    }
+    if(upper_checkbox.checked) {
+        usableChars += uppercase;
+    }
+    if(number_checkbox.checked) {
+        usableChars += numbers;
+    }
+    if(symbol_checkbox.checked) {
+        usableChars += symbols
+    }
+
+    for(let i=0; i<lengthSlider.value; i++) {
+        const randomIndex = Math.floor(Math.random()* usableChars.length);
+        const randomChar = usableChars[randomIndex];
         generatedPassword += randomChar;
     }
     passwordBox.value=generatedPassword;
