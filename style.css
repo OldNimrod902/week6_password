@@ -112,6 +112,16 @@ button {
     transition-duration: 0.4s;
 }
 
+.length-button {
+    width: 16px;
+    height: 16px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background-color: rrgb(0, 21, 53)
+}
+
 button:hover {
     background-color: rgb(136, 221, 255);
     color: black;

@@ -3,6 +3,8 @@ const lengthValue = document.getElementById("length-value");
 const generateButton = document.getElementById("generate-password");
 const passwordBox = document.getElementById("password-box");
 const copyButton = document.getElementById("copy-button");
+const minusButton = document.getElementById("minus-length");
+const plusButton = document.getElementById("plus-length");
 
 const lower_checkbox = document.getElementById("lower");
 const upper_checkbox = document.getElementById("upper");
@@ -53,6 +55,16 @@ let generatedPassword = "";
 let fantasySeparator = "_";
 
 lengthSlider.addEventListener("input", function() {
+    lengthValue.textContent = lengthSlider.value;
+});
+
+minusButton.addEventListener("click", function() {
+    lengthSlider.value -= 1;
+    lengthValue.textContent = lengthSlider.value;
+});
+
+plusButton.addEventListener("click", function() {
+    lengthSlider.value = Number(lengthSlider.value) + 1;
     lengthValue.textContent = lengthSlider.value;
 });
 
