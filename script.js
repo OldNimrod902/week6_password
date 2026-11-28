@@ -51,5 +51,10 @@ generateButton.addEventListener("click", function() {
 
 copyButton.addEventListener("click", function() {
     passwordBox.select();
-    document.execCommand("copy");
+    navigator.clipboard.writeText(passwordBox.value);
+
+    copyButton.textContent = "Copied to clipboard";
+    setTimeout(function() {
+        copyButton.textContent = "Copy"
+    }, 1500)
 });
