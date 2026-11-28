@@ -23,6 +23,11 @@ const fantasy_checkbox_number = document.getElementById("fantasy-include-number"
 const fantasy_checkbox_capitalisation = document.getElementById("fantasy-capitalisation");
 const fantasy_separator_selection = document.getElementById("fantasy_separator");
 
+const bulk_amount = document.getElementById("bulk-amount");
+const bulk_generateButton = document.getElementById("bulk-generate");
+const bulk_copy = document.getElementById("bulk-copy");
+const bulk_results = document.getElementById("bulk-results");
+
 const lowercase = "abcdefghijkmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 const symbols = "!@#$%^&*.,[]{}()<>?";
@@ -56,6 +61,40 @@ let usableChars = "";
 let generatedPassword = "";
 let fantasySeparator = "_";
 
+function createPassword() {
+    generatedPassword = "";
+    usableChars = "";
+    if(lower_checkbox.checked) {
+        usableChars += lowercase;
+    }
+    if(upper_checkbox.checked) {
+        usableChars += uppercase;
+    }
+    if(number_checkbox.checked) {
+        usableChars += numbers;
+    }
+    if(symbol_checkbox.checked) {
+        usableChars += symbols;
+    }
+    if(similar_checkbox.checked) {
+        usableChars += similar;
+    }
+    if(usableChars.length === 0) {
+        passwordBox.value="Select at least a single option!";
+        return;
+    }
+    for(let i=0; i<lengthSlider.value; i++) {
+        const randomIndex = Math.floor(Math.random()* usableChars.length);
+        const randomChar = usableChars[randomIndex];
+        generatedPassword += randomChar;
+    }
+    return generatedPassword;
+}
+
+bulk_generateButton.addEventListener("click", function() {
+
+});
+
 lengthSlider.addEventListener("input", function() {
     lengthValue.textContent = lengthSlider.value;
 });
@@ -87,33 +126,7 @@ fantasy_separator_selection.addEventListener("change", function() {
 })
 
 generateButton.addEventListener("click", function() {
-    generatedPassword = "";
-    usableChars = "";
-    if(lower_checkbox.checked) {
-        usableChars += lowercase;
-    }
-    if(upper_checkbox.checked) {
-        usableChars += uppercase;
-    }
-    if(number_checkbox.checked) {
-        usableChars += numbers;
-    }
-    if(symbol_checkbox.checked) {
-        usableChars += symbols;
-    }
-    if(similar_checkbox.checked) {
-        usableChars += similar;
-    }
-    if(usableChars.length === 0) {
-        passwordBox.value="Select at least a single option!";
-        return;
-    }
-    for(let i=0; i<lengthSlider.value; i++) {
-        const randomIndex = Math.floor(Math.random()* usableChars.length);
-        const randomChar = usableChars[randomIndex];
-        generatedPassword += randomChar;
-    }
-    passwordBox.value=generatedPassword;
+    passwordBox.value=createPassword();
 });
 
 fantasy_generateButton.addEventListener("click", function() {

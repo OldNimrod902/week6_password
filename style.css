@@ -8,6 +8,17 @@ h4 {
     font-family: 'JetBrains Mono', Courier, monospace;
 }
 
+#bulk-results {
+    padding: 10px;
+    font-family: 'JetBrains Mono', Courier, monospace;
+    background-color: rgb(197, 216, 228);
+    color: rgb(0, 22, 70);
+    border-color: rgb(58, 61, 73);
+    border-style: solid;
+    border-width: 3px;
+    margin: 10px 0px;
+}
+
 .container {
     height: auto;
     background-color: rgb(198, 226, 255);
