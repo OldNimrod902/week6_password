@@ -18,6 +18,7 @@ const fantasy_copyButton = document.getElementById("fantasy-copy-button");
 const fantasy_checkbox_symbol = document.getElementById("fantasy-include-symbol");
 const fantasy_checkbox_number = document.getElementById("fantasy-include-number");
 const fantasy_checkbox_capitalisation = document.getElementById("fantasy-capitalisation");
+const fantasy_separator_selection = document.getElementById("fantasy_separator");
 
 const lowercase = "abcdefghijklmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
@@ -48,7 +49,8 @@ const fantasy_wordlist = [
 ];
 
 let usableChars = "";
-let generatedPassword = ""
+let generatedPassword = "";
+let fantasySeparator = "_";
 
 lengthSlider.addEventListener("input", function() {
     lengthValue.textContent = lengthSlider.value;
@@ -57,6 +59,18 @@ lengthSlider.addEventListener("input", function() {
 fantasy_wordAmountSlider.addEventListener("input", function() {
     fantasy_wordAmountValue.textContent = fantasy_wordAmountSlider.value;
 });
+
+fantasy_separator_selection.addEventListener("change", function() {
+    if(fantasy_separator_selection.value === "dash") {
+        fantasySeparator = "-";
+    }
+    else if(fantasy_separator_selection.value === "underline") {
+        fantasySeparator = "_";
+    }
+    else if(fantasy_separator_selection.value === "dots") {
+        fantasySeparator = ".";
+    }
+})
 
 generateButton.addEventListener("click", function() {
     generatedPassword = "";
@@ -93,15 +107,15 @@ fantasy_generateButton.addEventListener("click", function() {
         word = word.charAt(0).toUpperCase() + word.slice(1);
     }
     generatedPassword += word;
+
     for(let i=0; i<fantasy_wordAmountSlider.value-1; i++) {
         if(fantasy_checkbox_number.checked) {
             generatedPassword += Math.floor(Math.random() * 10);
-        }
-        word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
-        
+        }        
         if(fantasy_checkbox_symbol.checked) {
             generatedPassword += symbols[Math.floor(Math.random()* symbols.length)];
         }
+        generatedPassword += fantasySeparator;
 
         word = fantasy_wordlist[Math.floor(Math.random()* fantasy_wordlist.length)];
         if(fantasy_checkbox_capitalisation.checked) {

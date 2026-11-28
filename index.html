@@ -54,7 +54,7 @@
     </div>
 
     <div class="container">
-        <h2>Fantasy word based generator</h2>
+        <h2>Fantasy password generator</h2>
         <div class="container-generated">
             <input type="text" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
             <button id="fantasy-copy-button">Copy</button>
@@ -67,7 +67,7 @@
 
         <div class="option">
             <label>
-                <input type="checkbox" id="fantasy-include-symbol" checked>
+                <input type="checkbox" id="fantasy-include-symbol">
                 Add symbols between words
             </label>
         </div>
@@ -87,7 +87,7 @@
             <label for="fantasy_separator">Select separator style: </label>
             <select id="fantasy_separator">
                 <option value="dash">Dashes (-)</option>
-                <option value="underline">Underscores (_)</option>
+                <option value="underline" selected>Underscores (_)</option>
                 <option value="dots">Dots (.)</option>
             </select>
         </div>
