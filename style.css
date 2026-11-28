@@ -18,3 +18,28 @@ body {
     box-sizing: border-box;
     margin: 30px auto;
 }
+
+button {
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(5, 59, 139);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 12px 12px;
+}
+
+button:hover {
+    background-color: rgb(136, 221, 255);
+}
+
+.password-box {
+    width: 400px;
+    padding: 12px;
+    background-color: rgb(198, 244, 255);
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    border: none;
+    border-radius: 10px;
+}
