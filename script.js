@@ -2,6 +2,7 @@ const lengthSlider = document.getElementById("length");
 const lengthValue = document.getElementById("length-value");
 const generateButton = document.getElementById("generate-password");
 const passwordBox = document.getElementById("password-box");
+const copyButton = document.getElementById("copy-button");
 
 const lower_checkbox = document.getElementById("lower");
 const upper_checkbox = document.getElementById("upper");
@@ -36,7 +37,10 @@ generateButton.addEventListener("click", function() {
     if(symbol_checkbox.checked) {
         usableChars += symbols
     }
-
+    if(usableChars.length === 0) {
+        passwordBox.value="Select at least a single option!";
+        return;
+    }
     for(let i=0; i<lengthSlider.value; i++) {
         const randomIndex = Math.floor(Math.random()* usableChars.length);
         const randomChar = usableChars[randomIndex];
@@ -45,3 +49,7 @@ generateButton.addEventListener("click", function() {
     passwordBox.value=generatedPassword;
 });
 
+copyButton.addEventListener("click", function() {
+    passwordBox.select();
+    document.execCommand("copy");
+});
