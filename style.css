@@ -4,6 +4,10 @@ body {
     min-height: 100vh;
 }
 
+h4 {
+    font-family: 'JetBrains Mono', Courier, monospace;
+}
+
 .container {
     height: auto;
     background-color: rgb(198, 226, 255);
@@ -46,6 +50,7 @@ body {
     background-color: rgb(165, 226, 52);
     font-weight: bold;
     color: rgb(54, 33, 0);
+    cursor: url("cursor_select.cur"), auto;
 }
 
 .container-fantasy button {
@@ -71,11 +76,13 @@ body {
     max-width: 750px;
     box-sizing: border-box;
     margin: 30px auto;
+    cursor: url("cursor_select.cur"), auto;
 }
 
 .container-fantasy .length-selector {
     width: 100%;
     accent-color: rgb(165, 226, 52);
+    cursor: url("cursor_select.cur"), auto;
 }
 
 .container-generated {
@@ -99,6 +106,7 @@ body {
 
 .option-fantasy {
     margin: 5px 5px;
+
 }
 
 button {
@@ -106,7 +114,7 @@ button {
     border-radius: 10px;
     background-color: rgb(5, 59, 139);
     color: white;
-    cursor: url("cursor_select.cur"), auto;
+    cursor: pointer;
     font-weight: bold;
     padding: 12px 12px;
     transition-duration: 0.4s;
@@ -132,7 +140,6 @@ button:hover {
     min-width: none;
     padding: 12px;
     background-color: rgb(198, 244, 255);
-    cursor: url("cursor_select.cur"), auto;
     font-family: 'JetBrains Mono', Courier, monospace;
     font-weight: bold;
     border: none;
