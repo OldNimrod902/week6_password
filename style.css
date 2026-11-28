@@ -8,6 +8,11 @@ h4 {
     font-family: 'JetBrains Mono', Courier, monospace;
 }
 
+h2 {
+    text-align: center;
+    font-family: 'JetBrains Mono', Courier, monospace;
+}
+
 nav a {
     color: rgb(215, 242, 255);
     padding: 8px;
@@ -19,6 +24,15 @@ nav a {
 
 nav a:hover {
     background-color: rgb(35, 138, 151);
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+a:hover {
+    color: black;
 }
 
 html {
