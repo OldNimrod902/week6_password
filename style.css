@@ -40,6 +40,7 @@ button:hover {
 
 .password-box {
     width: 400px;
+    max-width: 80%;
     padding: 12px;
     background-color: rgb(198, 244, 255);
     cursor: url("cursor_select.cur"), auto;
@@ -56,4 +57,5 @@ button:hover {
 
 #length-value {
     font-weight: bold;
+    font-family: 'JetBrains Mono', Courier, monospace;
 }
