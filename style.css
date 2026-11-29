@@ -103,6 +103,7 @@ html {
 
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
 }
@@ -265,6 +266,27 @@ button:hover {
     font-weight: bold;
     border: none;
     border-radius: var(--button-border-radius);
+    color: var(--primary-text-color);
+}
+
+.password-box::placeholder {
+    color: var(--primary-text-color);
+}
+
+.password-box-fantasy {
+    background-color: rgb(220, 255, 174);
+    flex: 1;
+    min-width: none;
+    padding: 12px;
+    font-family: 'JetBrains Mono', Courier, monospace;
+    font-weight: bold;
+    border: none;
+    border-radius: var(--button-border-radius);
+    color: rgb(0, 32, 0);
+}
+
+.password-box::placeholder {
+    color: rgb(0, 59, 0);
 }
 
 .length-selector {
