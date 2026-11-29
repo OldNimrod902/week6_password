@@ -60,6 +60,29 @@ const fantasy_wordlist = [
     "villian"
 ];
 
+const commonPasswordList = [
+    "123456",
+    "12345678",
+    "0000",
+    "1234",
+    "000000",
+    "00000000",
+    "password",
+    'Password',
+    "password123",
+    "Password123",
+    "admin",
+    "qwerty",
+    "qwertyui",
+    "123456789",
+    "12345",
+    "Aa123456",
+    "1111",
+    "112233",
+    "P@ssw0rd",
+    "test"
+]
+
 let usableChars = "";
 let generatedPassword = "";
 let fantasySeparator = "_";
@@ -128,6 +151,9 @@ strength_input.addEventListener("input", function() {
     }
     else {
         strength_result.textContent = "very strong";
+    }
+    if(commonPasswordList.includes(password)) {
+        strength_result.textContent = "trivial";
     }
 });
 
