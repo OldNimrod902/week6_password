@@ -253,7 +253,6 @@ button {
     justify-content: center;
     align-items: center;
     border-radius: 100px;
-    background-color: rrgb(0, 21, 53);
 }
 
 button:hover {

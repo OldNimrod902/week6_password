@@ -27,6 +27,7 @@ const bulk_amount = document.getElementById("bulk-amount");
 const bulk_generateButton = document.getElementById("bulk-generate");
 const bulk_copy = document.getElementById("bulk-copy");
 const bulk_results = document.getElementById("bulk-results");
+const bulk_txt_export = document.getElementById("bulk-txt");
 
 const strength_input = document.getElementById("strength-tester-input");
 const strength_result = document.getElementById("strength-tester-result");
@@ -179,7 +180,21 @@ bulk_copy.addEventListener("click", function() {
     setTimeout(function() {
         bulk_copy.textContent = "Copy all"
     }, 1500)
-})
+});
+
+bulk_txt_export.addEventListener("click", function() {
+    let text = bulk_results.innerText;
+    const file = new Blob([text], {type: "text/plain"});
+    const url = URL.createObjectURL(file);
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "exported_passwords.txt";
+
+    link.click();
+
+    URL.revokeObjectURL(url);
+});
 
 lengthSlider.addEventListener("input", function() {
     lengthValue.textContent = lengthSlider.value;
