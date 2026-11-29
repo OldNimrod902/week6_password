@@ -114,9 +114,9 @@ nav {
     color: rgb(131, 236, 235);
     border-color: rgb(91, 192, 190);
     border-style: solid;
-    border-width: 3px;
+    border-width: 2.5px;
     margin: 10px 0px;
-    border-radius: 10px;
+    border-radius: 5px;
 }
 
 #bulk-amount {
