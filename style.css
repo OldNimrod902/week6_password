@@ -1,14 +1,19 @@
 :root {
-    --primary-accent-color: rgb(20, 58, 116);
-    --primary-accent-hover: rgb(136, 221, 255);
-    --primary-text-color: black;
+    --primary-accent-color: rgb(91, 192, 190);
+    --primary-accent-hover: rgb(58, 80, 107);
+    --primary-header-text-color: rgb(255, 255, 255);
+    --primary-text-color: rgba(255, 255, 255, 0.774);
     --alternate-text-color: white;
-    --primary-button-text-color: white;
-    --primary-button-hover-text-color: black;
+    --primary-button-text-color: rgb(11, 19, 43);
+    --primary-button-hover-text-color: rgb(255, 255, 255);
     --darker-accent-color-bg: rgb(76, 111, 148);
     --shadow-color: rgba(32, 31, 92, 0.171);
-    --text-input-field-color: rgb(198, 244, 255);
-    --secondary-container-color: rgb(139, 171, 206);
+    --text-input-field-color: rgb(68, 84, 134);
+    --primary-container-color: rgb(11, 19, 43);
+    --secondary-container-color: rgb(28, 37, 65);
+    --container-border-color: rgb(0, 34, 56);
+
+    --button-border-radius: 5px;
 
     --fantasy-accent-color: rgb(165, 226, 52);
     --fantasy-button-color-text: rgb(77, 43, 4);
@@ -16,20 +21,28 @@
 
 }
 
-
+html {
+    color: var(--primary-text-color);
+}
 
 body {
-    font-family: 'Archivo', Tahoma, Geneva, Verdana, sans-serif;   
-    background-image: linear-gradient(to bottom right, rgb(176, 205, 221), rgb(151, 196, 214));
+    font-family: 'Archivo', Tahoma, Geneva, Verdana, sans-serif;  
+    background-image: radial-gradient(rgb(17, 42, 56), rgb(4, 11, 14));
     min-height: 100vh;
 }
 
-h4 {
-    font-family: 'JetBrains Mono', Courier, monospace;
+h1 {
+    color: var(--primary-header-text-color);
 }
 
 h2 {
+    color: var(--primary-header-text-color);
     text-align: center;
+    font-family: 'JetBrains Mono', Courier, monospace;
+}
+
+h4 {
+    color: var(--primary-header-text-color);
     font-family: 'JetBrains Mono', Courier, monospace;
 }
 
@@ -45,8 +58,8 @@ h2 {
     width: 0%;
     height: 100%;
     border-radius: 16px 0px 0px 16px;
-    background-image: linear-gradient(to right, rgb(90, 163, 212), rgb(108, 196, 255));
-    transition-duration: 0.4s;
+    background-image: linear-gradient(to right, rgb(66, 145, 143), rgb(91, 192, 190));
+    transition-duration: 0.5s;
 }
 
 #strength-tester-result {
@@ -66,8 +79,9 @@ nav a {
     padding: 8px;
     background-color: var(--primary-accent-color);
     text-decoration: none;
-    border-radius: 8px;
-    transition-duration: 0.4s;
+    border-radius: var(--button-border-radius);
+    transition-duration: 0.2s;
+    font-size: 16px;
 }
 
 nav a:hover {
@@ -96,9 +110,9 @@ nav {
 #bulk-results {
     padding: 10px;
     font-family: 'JetBrains Mono', Courier, monospace;
-    background-color: rgb(197, 216, 228);
-    color: rgb(0, 22, 70);
-    border-color: rgb(58, 61, 73);
+    background-color: rgb(28, 37, 65);
+    color: rgb(131, 236, 235);
+    border-color: rgb(91, 192, 190);
     border-style: solid;
     border-width: 3px;
     margin: 10px 0px;
@@ -110,16 +124,16 @@ nav {
     color: var(--alternate-text-color);
     padding: 10px;
     width: 50px;
-    border-radius: 8px;
+    border-radius: var(--button-border-radius);
     border: none;
     font-family: 'JetBrains Mono', Courier, monospace;
 }
 
 .container {
     height: auto;
-    background-color: rgb(198, 226, 255);
+    background-color: var(--primary-container-color);
     border-radius: 10px;
-    border-color: rgb(62, 137, 187);
+    border-color: var(--container-border-color);
     border-style: solid;
     border-width: 3px;
     padding: 10px;
@@ -153,7 +167,7 @@ nav {
     font-family: 'Charm', Times, serif;
     padding: 8px 12px;
     border: none;
-    border-radius: 10px;
+    border-radius: var(--button-border-radius);
     background-color: var(--fantasy-accent-color);
     font-weight: bold;
     color: var(--fantasy-button-color-text);
@@ -163,13 +177,13 @@ nav {
 .container-fantasy button {
     border: none;
     font-family: 'UnifrakturMaguntia';
-    border-radius: 10px;
+    border-radius: var(--button-border-radius);
     background-color: var(--fantasy-accent-color);
     color: var(--fantasy-button-color-text);
     cursor: url("cursor_select.cur"), auto;
     font-weight: bold;
     padding: 12px 12px;
-    transition-duration: 0.4s;
+    transition-duration: 0.2s;
 }
 
 .container-fantasy .container-generated {
@@ -218,13 +232,13 @@ nav {
 
 button {
     border: none;
-    border-radius: 10px;
+    border-radius: var(--button-border-radius);
     background-color: var(--primary-accent-color);
     color: var(--primary-button-text-color);
     cursor: pointer;
-    font-weight: bold;
     padding: 12px 12px;
-    transition-duration: 0.4s;
+    transition-duration: 0.2s;
+    font-size: 16px;
 }
 
 .length-button {
@@ -239,7 +253,7 @@ button {
 
 button:hover {
     background-color: var(--primary-accent-hover);
-    color: black;
+    color: var(--primary-button-hover-text-color);
 }
 
 .password-box {
@@ -276,7 +290,7 @@ button:hover {
 select {
     padding: 8px 12px;
     border: none;
-    border-radius: 10px;
+    border-radius: var(--button-border-radius);
     background-color: var(--primary-accent-color);
     font-family: 'Archivo', Tahoma, Geneva, Verdana, sans-serif;  
     font-weight: bold;
