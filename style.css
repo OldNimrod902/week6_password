@@ -191,6 +191,10 @@ nav {
     background-color: rgb(12, 68, 12);
 }
 
+.container-fantasy label {
+    cursor: url("cursor_select.cur"), auto;
+}
+
 .container-fantasy .container-generated {
     display: flex;
     gap: 10px;
@@ -228,11 +232,12 @@ nav {
     accent-color: var(--fantasy-accent-color);
     width: 16px;
     height: 16px;
+    cursor: url("cursor_select.cur"), auto;
 }
 
 .option-fantasy {
     margin: 5px 5px;
-
+    cursor: url("cursor_select.cur"), auto;
 }
 
 button {
@@ -286,6 +291,7 @@ button:hover {
     border: none;
     border-radius: var(--button-border-radius);
     color: rgb(0, 32, 0);
+    cursor: url(cursor_text.cur), auto;
 }
 
 .password-box-fantasy::placeholder {
