@@ -186,10 +186,11 @@ bulk_txt_export.addEventListener("click", function() {
     let text = bulk_results.innerText;
     const file = new Blob([text], {type: "text/plain"});
     const url = URL.createObjectURL(file);
+    const date = new Date();
 
     const link = document.createElement("a");
     link.href = url;
-    link.download = "exported_passwords.txt";
+    link.download = "exported_passwords_"+ date.getFullYear() + "_" + (date.getMonth()+1)+ "_" + date.getDate() + "-" + date.getHours() + "_" + date.getMinutes() +".txt";
 
     link.click();
 
