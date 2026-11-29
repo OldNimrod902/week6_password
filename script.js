@@ -181,13 +181,15 @@ strength_input.addEventListener("input", function() {
 bulk_generateButton.addEventListener("click", function() {
     bulk_results.innerHTML = "";
     const amount = Number(bulk_amount.value);
-    for(let i=0; i<amount; i++) {
-        let password = createPassword();
+    const p = document.createElement("p");
 
-        const password_element = document.createElement("p");
-        password_element.textContent = password;
-        bulk_results.appendChild(password_element);
+    for(let i=0; i<amount; i++) {
+        if(i >0) {
+            p.appendChild(document.createElement("br"));
+        }
+        p.appendChild(document.createTextNode(createPassword()));
     }
+    bulk_results.appendChild(p);
 });
 
 bulk_copy.addEventListener("click", function() {
