@@ -28,6 +28,10 @@ const bulk_generateButton = document.getElementById("bulk-generate");
 const bulk_copy = document.getElementById("bulk-copy");
 const bulk_results = document.getElementById("bulk-results");
 
+const strength_input = document.getElementById("strength-tester-input");
+const strength_button = document.getElementById("strength-tester-button");
+const strength_result = document.getElementById("strength-tester-result");
+
 const lowercase = "abcdefghijkmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 const symbols = "!@#$%^&*.,[]{}()<>?";
@@ -90,6 +94,43 @@ function createPassword() {
     }
     return generatedPassword;
 }
+
+strength_button.addEventListener("click", function() {
+    let score = 0;
+    let password = strength_input.value;
+    const regex = /[!@#$%^&*()\-+={}[\]:;"'<>,.?\/|\\]/;
+
+    if(password.length >= 8) {
+        score++;
+    }
+    if(password.length >= 12) {
+        score++;
+    }
+    if(/[a-z]/.test(password)) {
+        score++;
+    }
+    if(/[A-Z]/.test(password)) {
+        score++;
+    }
+    if(/[0-9]/.test(password)) {
+        score++;
+    }
+    if(regex.test(password)) {
+        score += 2;
+    }
+    if(score <=2) {
+        strength_result.textContent = "Your password is weak";
+    }
+    else if(score <=4) {
+        strength_result.textContent = "Your password is medium";
+    }
+    else if(score <=6) {
+        strength_result.textContent = "Your password is strong";
+    }
+    else {
+        strength_result.textContent = "Your password is very strong";
+    }
+})
 
 bulk_generateButton.addEventListener("click", function() {
     bulk_results.innerHTML = "";

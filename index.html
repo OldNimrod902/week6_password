@@ -16,12 +16,13 @@
         <nav>
             <a href="#classic-generator">Classic generator</a>
             <a href="#bulk-generator">Bulk generator</a>
+            <a href="#strength-tester">Password strength tester</a>
             <a href="#fantasy-generator">Fantasy generator</a>
             <a href="#important-info">Important information</a>
         </nav>
     </div>
     <div class="container" id="classic-generator">
-        <h2 style="text-align: center;">Character based generator</h2>
+        <h2>Character based generator</h2>
         <div class="container-generated">
             <input type="text" class="password-box" id="password-box" placeholder="The generated password will be here" readonly>
             <button id="copy-button">Copy</button>
@@ -79,16 +80,26 @@
         
     </div>
 
+    <div class="container" id="strength-tester">
+        <h2>Password strength tester</h2>
+        <p>Check if your password is safe enough to not get brute forced</p>
+        <div class="container-generated">
+            <input type="password" placeholder="Enter your password here, to check it's strength" id="strength-tester-input" class="password-box">
+            <button id="strength-tester-button">Check strength</button>
+        </div>
+        <p id="strength-tester-result">Enter a password to test its strength</p>
+    </div>
+
     <div class="container">
         <h2>Check if you are a victim of a data breach</h2>
         <img src="pwned_logo.webp" alt="Have i been Pwned" width="250px" style="display: block; margin: auto;">
-        <p>This is a great, <b>free</b> <i>external site</i> not made by me. You can use to check if your email adress/password got leaked in a data breach.</p>
+        <p>This is a great, <b>free</b> <i>external site</i> not made by me. You can use it to check if your email address/password got leaked in a data breach.</p>
         <button> <a href="https://haveibeenpwned.com/">Email checker</a></button>
         <button> <a href="https://haveibeenpwned.com/Passwords">Password chacker</a></button>
     </div>
 
     <div class="container-fantasy" id="fantasy-generator">
-        <h2 style="font-family: 'UnifrakturMaguntia'; text-align: center; text-transform: none;">Fantasy password generator</h2>
+        <h2 style="font-family: 'UnifrakturMaguntia'; text-transform: none;">Fantasy password generator</h2>
         <div class="container-generated">
             <input type="text" style="background-color: rgb(220, 255, 174);" class="password-box" id="fantasy-password-box" placeholder="The generated password will be here" readonly>
             <button id="fantasy-copy-button">Copy</button>
