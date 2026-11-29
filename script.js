@@ -30,6 +30,7 @@ const bulk_results = document.getElementById("bulk-results");
 
 const strength_input = document.getElementById("strength-tester-input");
 const strength_result = document.getElementById("strength-tester-result");
+const strength_bar = document.getElementById("strength-bar-colored-part");
 
 const lowercase = "abcdefghijkmnopqrstuvwxyz";
 const uppercase = "ABCDEFGHJKLMNPQRSTUVWXYZ";
@@ -152,8 +153,10 @@ strength_input.addEventListener("input", function() {
     else {
         strength_result.textContent = "very strong";
     }
+    strength_bar.style.width = (score / 7 * 100) + "%";
     if(commonPasswordList.includes(password)) {
         strength_result.textContent = "trivial";
+        strength_bar.style.width = "10%";
     }
 });
 
