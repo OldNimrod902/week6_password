@@ -59,7 +59,24 @@ const fantasy_wordlist = [
     "stories",
     "hope",
     "cosplay",
-    "villian"
+    "villian",
+    "fiction",
+    "imaginary",
+    "fairytale",
+    "wish",
+    "dreamer",
+    "superhero",
+    "epic",
+    "fun",
+    "nightmare",
+    "scifi",
+    "mind",
+    "mindforming",
+    "comic-book",
+    "mmorpg",
+    "zelda",
+    "witchcraft",
+    "potter"
 ];
 
 const commonPasswordList = [
