@@ -142,16 +142,16 @@ strength_input.addEventListener("input", function() {
         score += 2;
     }
     if(score <=2) {
-        strength_result.textContent = "weak";
+        strength_result.textContent = "Weak";
     }
     else if(score <=4) {
-        strength_result.textContent = "medium";
+        strength_result.textContent = "Medium";
     }
     else if(score <=6) {
-        strength_result.textContent = "strong";
+        strength_result.textContent = "Strong";
     }
     else {
-        strength_result.textContent = "very strong";
+        strength_result.textContent = "Very strong";
     }
     strength_bar.style.width = (score / 7 * 100) + "%";
     if(commonPasswordList.includes(password)) {
