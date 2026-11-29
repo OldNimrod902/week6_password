@@ -187,6 +187,10 @@ nav {
     transition-duration: 0.2s;
 }
 
+.container-fantasy button:hover {
+    background-color: rgb(12, 68, 12);
+}
+
 .container-fantasy .container-generated {
     display: flex;
     gap: 10px;
@@ -249,7 +253,7 @@ button {
     justify-content: center;
     align-items: center;
     border-radius: 100px;
-    background-color: rrgb(0, 21, 53)
+    background-color: rrgb(0, 21, 53);
 }
 
 button:hover {
@@ -285,7 +289,7 @@ button:hover {
     color: rgb(0, 32, 0);
 }
 
-.password-box::placeholder {
+.password-box-fantasy::placeholder {
     color: rgb(0, 59, 0);
 }
 
